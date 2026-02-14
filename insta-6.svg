@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#3E2E1E"/>
+  <!-- Takeaway cup icon -->
+  <g transform="translate(300,255)" opacity="0.6">
+    <!-- Cup body -->
+    <path d="M-35,-50 L-28,55 Q0,65 28,55 L35,-50" fill="none" stroke="#FAF7F2" stroke-width="2.5"/>
+    <!-- Lid -->
+    <rect x="-40" y="-60" width="80" height="15" rx="3" fill="none" stroke="#FAF7F2" stroke-width="2.5"/>
+    <!-- Lid top bump -->
+    <path d="M-15,-60 Q-15,-70 0,-70 Q15,-70 15,-60" fill="none" stroke="#FAF7F2" stroke-width="2"/>
+    <!-- Sleeve -->
+    <path d="M-33,-15 L-30,15 Q0,20 30,15 L33,-15" fill="none" stroke="#A67C52" stroke-width="2" opacity="0.5"/>
+    <!-- Steam from lid -->
+    <path d="M-5,-72 Q-8,-85 -2,-95" fill="none" stroke="#FAF7F2" stroke-width="1.5" opacity="0.3"/>
+    <path d="M8,-72 Q5,-85 11,-95" fill="none" stroke="#FAF7F2" stroke-width="1.5" opacity="0.3"/>
+  </g>
+  <text x="300" y="400" text-anchor="middle" font-family="Georgia, serif" font-size="36" fill="#FAF7F2" letter-spacing="4" opacity="0.85">IG 6</text>
+  <text x="300" y="435" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#A67C52" letter-spacing="2" opacity="0.5">@cafe</text>
+  <rect x="15" y="15" width="570" height="570" rx="20" fill="none" stroke="#A67C52" stroke-width="1" opacity="0.2"/>
+</svg>

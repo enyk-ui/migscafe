@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600">
+  <rect width="1200" height="600" fill="#2C2C2C"/>
+  <!-- Espresso machine icon -->
+  <g transform="translate(600,260)" opacity="0.7">
+    <!-- Machine body -->
+    <rect x="-100" y="-100" width="200" height="160" rx="8" fill="none" stroke="#A67C52" stroke-width="3"/>
+    <!-- Top piece -->
+    <rect x="-80" y="-120" width="160" height="25" rx="5" fill="none" stroke="#A67C52" stroke-width="2.5"/>
+    <!-- Gauge circles -->
+    <circle cx="-40" cy="-50" r="22" fill="none" stroke="#FAF7F2" stroke-width="2" opacity="0.6"/>
+    <circle cx="40" cy="-50" r="22" fill="none" stroke="#FAF7F2" stroke-width="2" opacity="0.6"/>
+    <!-- Gauge needles -->
+    <line x1="-40" y1="-50" x2="-30" y2="-60" stroke="#FAF7F2" stroke-width="1.5" opacity="0.6"/>
+    <line x1="40" y1="-50" x2="50" y2="-60" stroke="#FAF7F2" stroke-width="1.5" opacity="0.6"/>
+    <!-- Portafilter -->
+    <rect x="-30" y="30" width="60" height="8" rx="2" fill="none" stroke="#A67C52" stroke-width="2"/>
+    <path d="M-20,38 L-25,70 Q0,80 25,70 L20,38" fill="none" stroke="#A67C52" stroke-width="2"/>
+    <!-- Drip tray -->
+    <rect x="-70" y="60" width="140" height="10" rx="2" fill="none" stroke="#A67C52" stroke-width="1.5" opacity="0.5"/>
+    <!-- Steam wand -->
+    <path d="M-100,-20 L-130,-10 L-130,40" stroke="#FAF7F2" stroke-width="2" opacity="0.5" fill="none"/>
+    <!-- Espresso drip -->
+    <line x1="0" y1="70" x2="0" y2="85" stroke="#A67C52" stroke-width="1.5" opacity="0.4" stroke-dasharray="3,4"/>
+    <!-- Cup below -->
+    <path d="M-18,85 Q-20,110 0,115 Q20,110 18,85" fill="none" stroke="#FAF7F2" stroke-width="1.5" opacity="0.4"/>
+  </g>
+  <!-- Label -->
+  <text x="600" y="450" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#FAF7F2" letter-spacing="6" opacity="0.9">Espresso Machine</text>
+  <text x="600" y="485" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#A67C52" letter-spacing="3" opacity="0.6">REPLACE WITH PHOTO</text>
+  <!-- Decorative lines -->
+  <line x1="350" y1="510" x2="850" y2="510" stroke="#A67C52" stroke-width="1" opacity="0.25"/>
+</svg>

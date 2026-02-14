@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu — Mig's Cafe</title>
+    <meta name="description" content="Browse our menu of small-batch coffees, specialty drinks, and house-made bites at Mig's Cafe.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="nav nav--scrolled" id="navbar">
+        <div class="nav__container">
+            <a href="index.html" class="nav__logo">
+                <span class="nav__logo-icon">☕</span>
+                <span class="nav__logo-text">Mig's Cafe</span>
+            </a>
+            <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="nav__toggle-bar"></span>
+                <span class="nav__toggle-bar"></span>
+                <span class="nav__toggle-bar"></span>
+            </button>
+            <ul class="nav__menu" id="navMenu">
+                <li><a href="index.html" class="nav__link">Home</a></li>
+                <li><a href="index.html#vibe" class="nav__link">The Vibe</a></li>
+                <li><a href="menu.html" class="nav__link">Menu</a></li>
+                <li><a href="index.html#hours" class="nav__link">Visit Us</a></li>
+                <li><a href="index.html#social" class="nav__link">Follow</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ===== MENU HERO ===== -->
+    <header class="menu-page-hero">
+        <div class="menu-page-hero__overlay"></div>
+        <div class="menu-page-hero__content">
+            <h1>Our Menu</h1>
+            <p>Browse only — come visit us for the full experience.</p>
+        </div>
+    </header>
+
+    <!-- ===== MENU TABS ===== -->
+    <div class="menu-nav">
+        <div class="container">
+            <div class="menu-nav__inner">
+                <button class="menu-nav__tab active" data-target="brews">The Brews</button>
+                <button class="menu-nav__tab" data-target="bites">The Bites</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== THE BREWS ===== -->
+    <section class="menu-section" id="brews">
+        <div class="container">
+            <div class="menu-category">
+                <div class="menu-category__header">
+                    <h2>The Brews</h2>
+                    <p>Small-batch roasted. Carefully crafted. Always fresh.</p>
+                    <div class="menu-category__divider"></div>
+                </div>
+
+                <!-- Espresso Classics -->
+                <div class="menu-items">
+                    <div class="menu-subcategory">
+                        <h3>Espresso Classics</h3>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Espresso</div>
+                            <div class="menu-item__desc">Single-origin, small-batch roasted. Bold, clean, and nuanced.</div>
+                        </div>
+                        <div class="menu-item__price">₱120</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Americano</div>
+                            <div class="menu-item__desc">Double shot pulled long over filtered water. Smooth and full-bodied.</div>
+                        </div>
+                        <div class="menu-item__price">₱140</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Caffè Latte</div>
+                            <div class="menu-item__desc">Velvety steamed milk meets our signature espresso blend. Comforting.</div>
+                            <div class="menu-item__tag">☆ House Favorite</div>
+                        </div>
+                        <div class="menu-item__price">₱165</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Cappuccino</div>
+                            <div class="menu-item__desc">Equal parts espresso, steamed milk, and silky micro-foam.</div>
+                        </div>
+                        <div class="menu-item__price">₱160</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Flat White</div>
+                            <div class="menu-item__desc">Double ristretto with textured milk. Strong yet balanced.</div>
+                        </div>
+                        <div class="menu-item__price">₱170</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Cortado</div>
+                            <div class="menu-item__desc">Equal parts espresso and warm milk. No foam, no fuss — just coffee.</div>
+                        </div>
+                        <div class="menu-item__price">₱150</div>
+                    </div>
+
+                    <!-- Specialty -->
+                    <div class="menu-subcategory">
+                        <h3>Specialty & Signature</h3>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Mig's Signature Mocha</div>
+                            <div class="menu-item__desc">House-made chocolate ganache, double espresso, and steamed oat milk. Finished with cocoa dust.</div>
+                            <div class="menu-item__tag">★ Signature</div>
+                        </div>
+                        <div class="menu-item__price">₱195</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Spanish Latte</div>
+                            <div class="menu-item__desc">Sweetened condensed milk, espresso, and fresh milk. Creamy and indulgent.</div>
+                        </div>
+                        <div class="menu-item__price">₱185</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Vanilla Oak Latte</div>
+                            <div class="menu-item__desc">Madagascar vanilla bean infusion with our oak-barrel aged cold brew concentrate.</div>
+                            <div class="menu-item__tag">✦ New</div>
+                        </div>
+                        <div class="menu-item__price">₱210</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Dirty Matcha</div>
+                            <div class="menu-item__desc">Ceremonial-grade Uji matcha meets a shot of espresso over iced milk.</div>
+                        </div>
+                        <div class="menu-item__price">₱200</div>
+                    </div>
+
+                    <!-- Brewed & Cold -->
+                    <div class="menu-subcategory">
+                        <h3>Brewed & Cold</h3>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Single-Origin Pour Over</div>
+                            <div class="menu-item__desc">Hand-poured V60. Ask your barista about today's origin — it changes weekly.</div>
+                            <div class="menu-item__tag">☆ Barista's Pick</div>
+                        </div>
+                        <div class="menu-item__price">₱180</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Overnight Cold Brew</div>
+                            <div class="menu-item__desc">Slow-steeped for 18 hours. Incredibly smooth with chocolate and caramel notes.</div>
+                        </div>
+                        <div class="menu-item__price">₱175</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Iced Shaken Espresso</div>
+                            <div class="menu-item__desc">Triple shot, shaken with brown sugar and oat milk over ice. Energizing.</div>
+                        </div>
+                        <div class="menu-item__price">₱185</div>
+                    </div>
+
+                    <!-- Non-Coffee -->
+                    <div class="menu-subcategory">
+                        <h3>Not Coffee</h3>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Ceremonial Matcha Latte</div>
+                            <div class="menu-item__desc">Stone-ground Japanese matcha whisked with your choice of milk. Earthy and calming.</div>
+                        </div>
+                        <div class="menu-item__price">₱190</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Golden Turmeric Latte</div>
+                            <div class="menu-item__desc">Turmeric, ginger, cinnamon, and honey in steamed oat milk. Warm and healing.</div>
+                        </div>
+                        <div class="menu-item__price">₱175</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Hot Chocolate</div>
+                            <div class="menu-item__desc">Belgian dark chocolate melted into whole milk. Topped with house-made whip.</div>
+                        </div>
+                        <div class="menu-item__price">₱165</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Fresh Squeezed Juice</div>
+                            <div class="menu-item__desc">Orange, calamansi, or seasonal fruit. Pressed to order.</div>
+                        </div>
+                        <div class="menu-item__price">₱140</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== THE BITES ===== -->
+    <section class="menu-section" id="bites" style="background-color: var(--color-white);">
+        <div class="container">
+            <div class="menu-category">
+                <div class="menu-category__header">
+                    <h2>The Bites</h2>
+                    <p>House-made. Baked fresh daily. Best enjoyed with good company.</p>
+                    <div class="menu-category__divider"></div>
+                </div>
+
+                <div class="menu-items">
+                    <!-- Pastries -->
+                    <div class="menu-subcategory">
+                        <h3>Bakery & Pastries</h3>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Butter Croissant</div>
+                            <div class="menu-item__desc">Classic French-style, laminated by hand. 48-hour cold proof for maximum flakiness.</div>
+                            <div class="menu-item__tag">☆ House Favorite</div>
+                        </div>
+                        <div class="menu-item__price">₱120</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Almond Croissant</div>
+                            <div class="menu-item__desc">Filled with house-made frangipane and topped with sliced almonds and powdered sugar.</div>
+                        </div>
+                        <div class="menu-item__price">₱145</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Pain au Chocolat</div>
+                            <div class="menu-item__desc">Dark chocolate batons wrapped in buttery, layered pastry dough.</div>
+                        </div>
+                        <div class="menu-item__price">₱140</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Banana Walnut Loaf</div>
+                            <div class="menu-item__desc">Moist, warmly spiced, with toasted walnuts. A nostalgic slice of comfort.</div>
+                        </div>
+                        <div class="menu-item__price">₱110</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Cinnamon Roll</div>
+                            <div class="menu-item__desc">Soft brioche swirled with Saigon cinnamon and cream cheese glaze.</div>
+                        </div>
+                        <div class="menu-item__price">₱135</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Blueberry Scone</div>
+                            <div class="menu-item__desc">Crumbly, buttery, studded with sweet berries and drizzled with lemon glaze.</div>
+                        </div>
+                        <div class="menu-item__price">₱125</div>
+                    </div>
+
+                    <!-- Toasts & Savory -->
+                    <div class="menu-subcategory">
+                        <h3>Toasts & Savory</h3>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Sourdough Avocado Toast</div>
+                            <div class="menu-item__desc">House-made sourdough, smashed avocado, cherry tomatoes, microgreens, and chili flakes.</div>
+                            <div class="menu-item__tag">★ Signature</div>
+                        </div>
+                        <div class="menu-item__price">₱225</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Egg & Cheese Croissant</div>
+                            <div class="menu-item__desc">Slow-scrambled eggs and aged cheddar on a warm butter croissant.</div>
+                        </div>
+                        <div class="menu-item__price">₱195</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Mushroom & Gruyère Toast</div>
+                            <div class="menu-item__desc">Sautéed mixed mushrooms, melted Gruyère, and truffle oil on sourdough.</div>
+                            <div class="menu-item__tag">✦ New</div>
+                        </div>
+                        <div class="menu-item__price">₱235</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Ham & Brie Sandwich</div>
+                            <div class="menu-item__desc">Thinly sliced ham, creamy brie, arugula, and honey mustard on ciabatta.</div>
+                        </div>
+                        <div class="menu-item__price">₱245</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Caprese Panini</div>
+                            <div class="menu-item__desc">Fresh mozzarella, vine tomato, basil pesto, pressed on focaccia.</div>
+                        </div>
+                        <div class="menu-item__price">₱230</div>
+                    </div>
+
+                    <!-- Sweet Treats -->
+                    <div class="menu-subcategory">
+                        <h3>Sweet Treats</h3>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Basque Burnt Cheesecake</div>
+                            <div class="menu-item__desc">Caramelized, creamy, and slightly custardy. Our most-Instagrammed bite.</div>
+                            <div class="menu-item__tag">☆ House Favorite</div>
+                        </div>
+                        <div class="menu-item__price">₱185</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Tiramisu Cup</div>
+                            <div class="menu-item__desc">Layers of espresso-soaked ladyfingers, mascarpone, and cocoa. Made in-house daily.</div>
+                        </div>
+                        <div class="menu-item__price">₱175</div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item__info">
+                            <div class="menu-item__name">Cookie of the Day</div>
+                            <div class="menu-item__desc">Ask your barista — could be double choc chunk, matcha white choc, or salted caramel.</div>
+                        </div>
+                        <div class="menu-item__price">₱95</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== BROWSE ONLY NOTICE ===== -->
+    <section class="menu-notice">
+        <div class="container">
+            <p><strong>This is a browse-only menu.</strong><br>Visit us in person to enjoy these items freshly prepared — we'd love to see you.</p>
+            <a href="index.html#hours" class="btn btn--primary" style="margin-top: 1.5rem;">Find Our Location</a>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__brand">
+                    <span class="footer__logo">☕ Mig's Cafe</span>
+                    <p>Your daily neighborhood escape.<br>Come for the coffee. Stay for the moment.</p>
+                </div>
+                <div class="footer__links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#vibe">The Vibe</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="index.html#hours">Visit Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer__social">
+                    <h4>Connect</h4>
+                    <div class="footer__social-icons">
+                        <a href="https://www.instagram.com/migscafe" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                        </a>
+                        <a href="https://www.facebook.com/migscafe" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                        <a href="https://www.tiktok.com/@migscafe" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 Mig's Cafe. All rights reserved. Made with ♥ in Manila.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

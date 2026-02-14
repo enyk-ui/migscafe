@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#5C4033"/>
+      <stop offset="100%" stop-color="#4A3728"/>
+    </radialGradient>
+    <linearGradient id="steam" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#FAF7F2" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#FAF7F2" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#glow)"/>
+  <!-- Decorative line top -->
+  <line x1="660" y1="340" x2="1260" y2="340" stroke="#A67C52" stroke-width="1" opacity="0.5"/>
+  <!-- Coffee cup -->
+  <ellipse cx="960" cy="520" rx="80" ry="20" fill="none" stroke="#A67C52" stroke-width="3" opacity="0.7"/>
+  <path d="M880,520 Q875,620 910,660 Q940,680 960,680 Q980,680 1010,660 Q1045,620 1040,520" fill="none" stroke="#A67C52" stroke-width="3" opacity="0.7"/>
+  <!-- Handle -->
+  <path d="M1040,540 Q1090,540 1090,570 Q1090,600 1040,600" fill="none" stroke="#A67C52" stroke-width="3" opacity="0.7"/>
+  <!-- Saucer -->
+  <ellipse cx="960" cy="685" rx="100" ry="15" fill="none" stroke="#A67C52" stroke-width="2" opacity="0.5"/>
+  <!-- Steam lines -->
+  <path d="M930,500 Q925,470 935,440 Q945,410 930,380" fill="none" stroke="#FAF7F2" stroke-width="2" opacity="0.25"/>
+  <path d="M960,495 Q955,460 965,430 Q975,400 960,370" fill="none" stroke="#FAF7F2" stroke-width="2" opacity="0.3"/>
+  <path d="M990,500 Q985,470 995,440 Q1005,410 990,380" fill="none" stroke="#FAF7F2" stroke-width="2" opacity="0.25"/>
+  <!-- Label text -->
+  <text x="960" y="790" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="42" fill="#FAF7F2" letter-spacing="8" opacity="0.9">HERO IMAGE</text>
+  <text x="960" y="840" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#A67C52" letter-spacing="4" opacity="0.7">Cinematic cafe shot</text>
+  <!-- Decorative line bottom -->
+  <line x1="660" y1="880" x2="1260" y2="880" stroke="#A67C52" stroke-width="1" opacity="0.5"/>
+  <!-- Corner accents -->
+  <path d="M60,60 L60,120 M60,60 L120,60" stroke="#A67C52" stroke-width="2" opacity="0.3"/>
+  <path d="M1860,60 L1860,120 M1860,60 L1800,60" stroke="#A67C52" stroke-width="2" opacity="0.3"/>
+  <path d="M60,1020 L60,960 M60,1020 L120,1020" stroke="#A67C52" stroke-width="2" opacity="0.3"/>
+  <path d="M1860,1020 L1860,960 M1860,1020 L1800,1020" stroke="#A67C52" stroke-width="2" opacity="0.3"/>
+</svg>

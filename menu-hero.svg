@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 600" width="1920" height="600">
+  <defs>
+    <linearGradient id="bgMenu" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4A3728"/>
+      <stop offset="40%" stop-color="#5C4033"/>
+      <stop offset="100%" stop-color="#4A3728"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="600" fill="url(#bgMenu)"/>
+  <!-- Scattered coffee beans across the banner -->
+  <g opacity="0.2" stroke="#A67C52" stroke-width="1.5" fill="none">
+    <ellipse cx="200" cy="150" rx="12" ry="7" transform="rotate(-20,200,150)"/>
+    <ellipse cx="350" cy="400" rx="11" ry="6" transform="rotate(30,350,400)"/>
+    <ellipse cx="1550" cy="180" rx="12" ry="7" transform="rotate(15,1550,180)"/>
+    <ellipse cx="1650" cy="420" rx="10" ry="6" transform="rotate(-25,1650,420)"/>
+    <ellipse cx="500" cy="100" rx="10" ry="6" transform="rotate(40,500,100)"/>
+    <ellipse cx="1400" cy="480" rx="11" ry="6" transform="rotate(-15,1400,480)"/>
+  </g>
+  <!-- Central coffee cup icon -->
+  <g transform="translate(960,240)" opacity="0.5">
+    <ellipse cx="0" cy="0" rx="40" ry="10" fill="none" stroke="#FAF7F2" stroke-width="2"/>
+    <path d="M-40,0 Q-37,45 -20,55 Q0,65 20,55 Q37,45 40,0" fill="none" stroke="#FAF7F2" stroke-width="2"/>
+    <path d="M40,8 Q58,8 58,25 Q58,38 40,38" fill="none" stroke="#FAF7F2" stroke-width="2"/>
+    <!-- Steam -->
+    <path d="M-10,-15 Q-13,-30 -7,-42 Q-1,-54 -7,-65" fill="none" stroke="#FAF7F2" stroke-width="1.5" opacity="0.4"/>
+    <path d="M10,-15 Q7,-30 13,-42 Q19,-54 13,-65" fill="none" stroke="#FAF7F2" stroke-width="1.5" opacity="0.4"/>
+  </g>
+  <!-- Decorative line -->
+  <line x1="760" y1="340" x2="1160" y2="340" stroke="#A67C52" stroke-width="1" opacity="0.4"/>
+  <!-- Label -->
+  <text x="960" y="410" text-anchor="middle" font-family="Georgia, serif" font-size="48" fill="#FAF7F2" letter-spacing="12" opacity="0.9">MENU</text>
+  <text x="960" y="455" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#A67C52" letter-spacing="5" opacity="0.6">Hero Banner — Replace with photo</text>
+  <!-- Bottom decorative line -->
+  <line x1="760" y1="485" x2="1160" y2="485" stroke="#A67C52" stroke-width="1" opacity="0.4"/>
+  <!-- Corner accents -->
+  <path d="M50,50 L50,90 M50,50 L90,50" stroke="#A67C52" stroke-width="1.5" opacity="0.25"/>
+  <path d="M1870,50 L1870,90 M1870,50 L1830,50" stroke="#A67C52" stroke-width="1.5" opacity="0.25"/>
+  <path d="M50,550 L50,510 M50,550 L90,550" stroke="#A67C52" stroke-width="1.5" opacity="0.25"/>
+  <path d="M1870,550 L1870,510 M1870,550 L1830,550" stroke="#A67C52" stroke-width="1.5" opacity="0.25"/>
+</svg>

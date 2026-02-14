@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mig's Cafe — Your Daily Neighborhood Escape</title>
+    <meta name="description" content="Mig's Cafe: Small-batch coffee, house-made bites, and a cozy corner waiting for you. Visit us today.">
+
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Google Fonts: Playfair Display + Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="nav" id="navbar">
+        <div class="nav__container">
+            <a href="index.html" class="nav__logo">
+                <span class="nav__logo-icon">☕</span>
+                <span class="nav__logo-text">Mig's Cafe</span>
+            </a>
+            <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="nav__toggle-bar"></span>
+                <span class="nav__toggle-bar"></span>
+                <span class="nav__toggle-bar"></span>
+            </button>
+            <ul class="nav__menu" id="navMenu">
+                <li><a href="#home" class="nav__link">Home</a></li>
+                <li><a href="#vibe" class="nav__link">The Vibe</a></li>
+                <li><a href="menu.html" class="nav__link">Menu</a></li>
+                <li><a href="#hours" class="nav__link">Visit Us</a></li>
+                <li><a href="#social" class="nav__link">Follow</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <header class="hero" id="home">
+        <div class="hero__overlay"></div>
+        <div class="hero__content">
+            <p class="hero__subtitle">Established · Manila</p>
+            <h1 class="hero__title">Your Daily<br>Neighborhood Escape</h1>
+            <p class="hero__tagline">Small-batch coffee. House-made bites.<br>A cozy corner waiting just for you.</p>
+            <div class="hero__actions">
+                <a href="menu.html" class="btn btn--primary">Browse Our Menu</a>
+                <a href="#vibe" class="btn btn--outline">Discover the Vibe</a>
+            </div>
+            <div class="hero__scroll">
+                <span></span>
+                <div class="hero__scroll-line"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== ABOUT STRIP ===== -->
+    <section class="about-strip">
+        <div class="container">
+            <div class="about-strip__inner">
+                <div class="about-strip__item">
+                    <span class="about-strip__icon">🌿</span>
+                    <h3>Ethically Sourced</h3>
+                    <p>Beans from local Philippine farms, roasted with care.</p>
+                </div>
+                <div class="about-strip__item">
+                    <span class="about-strip__icon">🍞</span>
+                    <h3>Made Fresh Daily</h3>
+                    <p>Every pastry baked in-house before the sun comes up.</p>
+                </div>
+                <div class="about-strip__item">
+                    <span class="about-strip__icon">🛋️</span>
+                    <h3>Stay A While</h3>
+                    <p>Free Wi-Fi, cozy nooks, and no rush — ever.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== THE VIBE (GALLERY) ===== -->
+    <section class="vibe" id="vibe">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-header__label">Gallery</p>
+                <h2 class="section-header__title">The Vibe</h2>
+                <p class="section-header__desc">Step inside. Pull up a chair. This is what your morning could look like.</p>
+            </div>
+            <div class="vibe__grid">
+                <div class="vibe__item vibe__item--tall">
+                    <img src="vibe-1.svg" alt="Cozy seating area with warm lighting at Mig's Cafe" loading="lazy">
+                    <div class="vibe__item-overlay">
+                        <span>Cozy Corners</span>
+                    </div>
+                </div>
+                <div class="vibe__item">
+                    <img src="vibe-2.svg" alt="Barista crafting latte art at Mig's Cafe" loading="lazy">
+                    <div class="vibe__item-overlay">
+                        <span>Crafted With Care</span>
+                    </div>
+                </div>
+                <div class="vibe__item">
+                    <img src="vibe-3.svg" alt="Fresh pastries on display at Mig's Cafe" loading="lazy">
+                    <div class="vibe__item-overlay">
+                        <span>Fresh Every Morning</span>
+                    </div>
+                </div>
+                <div class="vibe__item vibe__item--wide">
+                    <img src="vibe-4.svg" alt="The warm interior and espresso machine at Mig's Cafe" loading="lazy">
+                    <div class="vibe__item-overlay">
+                        <span>The Heart of Mig's</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MENU PREVIEW ===== -->
+    <section class="menu-preview">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-header__label">A Taste</p>
+                <h2 class="section-header__title">What's Brewing</h2>
+                <p class="section-header__desc">From small-batch roasts to house-made sourdough — here's a glimpse.</p>
+            </div>
+            <div class="menu-preview__grid">
+                <div class="menu-preview__card">
+                    <div class="menu-preview__card-img">
+                        <img src="menu-brews.svg" alt="Selection of specialty coffee drinks" loading="lazy">
+                    </div>
+                    <div class="menu-preview__card-content">
+                        <h3>The Brews</h3>
+                        <p>Single-origin pour-overs, velvety lattes, and our signature cold brew — slow-steeped for 18 hours.</p>
+                        <a href="menu.html#brews" class="link-arrow">Explore Brews →</a>
+                    </div>
+                </div>
+                <div class="menu-preview__card">
+                    <div class="menu-preview__card-img">
+                        <img src="menu-bites.svg" alt="Fresh pastries and sandwiches" loading="lazy">
+                    </div>
+                    <div class="menu-preview__card-content">
+                        <h3>The Bites</h3>
+                        <p>House-made sourdough toasts, buttery croissants, and seasonal treats that pair perfectly with your cup.</p>
+                        <a href="menu.html#bites" class="link-arrow">Explore Bites →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== LOCATION & HOURS ===== -->
+    <section class="location" id="hours">
+        <div class="container">
+            <div class="location__inner">
+                <div class="location__info">
+                    <div class="section-header section-header--left">
+                        <p class="section-header__label">Find Us</p>
+                        <h2 class="section-header__title">Visit Mig's</h2>
+                    </div>
+
+                    <div class="location__detail">
+                        <div class="location__detail-icon">📍</div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>QMHX+9QV, Alicia, Isabela</p>
+                        </div>
+                    </div>
+
+                    <div class="location__detail">
+                        <div class="location__detail-icon">🕖</div>
+                        <div>
+                            <h4>Hours</h4>
+                            <div class="location__hours">
+                                <div class="location__hours-row">
+                                    <span>Monday – Friday</span>
+                                    <span>7:00 AM – 6:00 PM</span>
+                                </div>
+                                <div class="location__hours-row">
+                                    <span>Saturday</span>
+                                    <span>8:00 AM – 7:00 PM</span>
+                                </div>
+                                <div class="location__hours-row">
+                                    <span>Sunday</span>
+                                    <span>8:00 AM – 5:00 PM</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+
+                    <a href="https://www.google.com/maps/dir/?api=1&destination=Mig's+Cafe+QMHX%2B9QV+Alicia+Isabela" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--directions">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                        Get Directions
+                    </a>
+                </div>
+
+                <div class="location__map" id="map">
+                    <!-- Google Map Embed -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1500!2d121.6588!3d16.9231!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sQMHX%2B9QV+Alicia+Isabela!5e0!3m2!1sen!2sph!4v1700000000000" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Mig's Cafe Location on Google Maps">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== INSTAGRAM / SOCIAL ===== -->
+    <section class="social" id="social">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-header__label">@migscafe</p>
+                <h2 class="section-header__title">Follow the Journey</h2>
+                <p class="section-header__desc">Daily specials, behind-the-scenes moments, and the community that makes us — us.</p>
+            </div>
+
+            <!-- Instagram Embed Grid (placeholder — replace with live embed script) -->
+            <div class="social__grid" id="instagramFeed">
+                <div class="social__item">
+                    <img src="insta-1.svg" alt="Instagram post - Latte art" loading="lazy">
+                    <div class="social__item-overlay">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                    </div>
+                </div>
+                <div class="social__item">
+                    <img src="insta-2.svg" alt="Instagram post - Cozy interior" loading="lazy">
+                    <div class="social__item-overlay">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                    </div>
+                </div>
+                <div class="social__item">
+                    <img src="insta-3.svg" alt="Instagram post - Fresh pastry" loading="lazy">
+                    <div class="social__item-overlay">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                    </div>
+                </div>
+                <div class="social__item">
+                    <img src="insta-4.svg" alt="Instagram post - Community event" loading="lazy">
+                    <div class="social__item-overlay">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                    </div>
+                </div>
+                <div class="social__item">
+                    <img src="insta-5.svg" alt="Instagram post - Espresso shot" loading="lazy">
+                    <div class="social__item-overlay">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                    </div>
+                </div>
+                <div class="social__item">
+                    <img src="insta-6.svg" alt="Instagram post - Daily special" loading="lazy">
+                    <div class="social__item-overlay">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                    </div>
+                </div>
+            </div>
+
+            <div class="social__cta">
+                <a href="https://www.instagram.com/migs_cafe" target="_blank" rel="noopener noreferrer" class="btn btn--dark">
+                    Follow @migscafe on Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__brand">
+                    <span class="footer__logo">☕ Mig's Cafe</span>
+                    <p>Your daily neighborhood escape.<br>Come for the coffee. Stay for the moment.</p>
+                </div>
+                <div class="footer__links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#vibe">The Vibe</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="#hours">Visit Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer__social">
+                    <h4>Connect</h4>
+                    <div class="footer__social-icons">
+                        <a href="https://www.instagram.com/migs_cafe/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=100086336528315" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                        <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 Mig's Cafe. All rights reserved. Made with ♥ in Manila.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

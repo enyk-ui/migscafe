@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#4A3728"/>
+  <!-- Coffee cup top view -->
+  <g transform="translate(300,270)" opacity="0.6">
+    <circle cx="0" cy="0" r="70" fill="#3E2E1E" stroke="#A67C52" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="58" fill="none" stroke="#D4B896" stroke-width="1" opacity="0.4"/>
+    <!-- Simple heart latte art -->
+    <path d="M0,20 Q-20,-5 -15,-20 Q-10,-35 0,-20 Q10,-35 15,-20 Q20,-5 0,20Z" fill="none" stroke="#D4B896" stroke-width="1.5" opacity="0.7"/>
+  </g>
+  <!-- IG label -->
+  <text x="300" y="400" text-anchor="middle" font-family="Georgia, serif" font-size="36" fill="#FAF7F2" letter-spacing="4" opacity="0.85">IG 1</text>
+  <text x="300" y="435" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#A67C52" letter-spacing="2" opacity="0.5">@cafe</text>
+  <!-- Instagram-style rounded border -->
+  <rect x="15" y="15" width="570" height="570" rx="20" fill="none" stroke="#A67C52" stroke-width="1" opacity="0.2"/>
+</svg>

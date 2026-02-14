@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <rect width="800" height="800" fill="#4A3728"/>
+  <!-- Latte art - cup from top view -->
+  <g transform="translate(400,370)">
+    <!-- Outer cup rim -->
+    <circle cx="0" cy="0" r="130" fill="#3E2E1E" stroke="#A67C52" stroke-width="3" opacity="0.8"/>
+    <!-- Coffee surface -->
+    <circle cx="0" cy="0" r="115" fill="#6B4226"/>
+    <!-- Latte art leaf pattern -->
+    <g fill="none" stroke="#D4B896" stroke-width="2.5" opacity="0.8">
+      <path d="M0,60 Q0,0 0,-70"/>
+      <path d="M0,40 Q-30,25 -45,0 Q-30,15 0,20"/>
+      <path d="M0,40 Q30,25 45,0 Q30,15 0,20"/>
+      <path d="M0,15 Q-25,5 -35,-20 Q-20,-5 0,0"/>
+      <path d="M0,15 Q25,5 35,-20 Q20,-5 0,0"/>
+      <path d="M0,-10 Q-18,-20 -25,-45 Q-12,-25 0,-20"/>
+      <path d="M0,-10 Q18,-20 25,-45 Q12,-25 0,-20"/>
+    </g>
+    <!-- Foam edge highlight -->
+    <circle cx="0" cy="0" r="115" fill="none" stroke="#D4B896" stroke-width="1" opacity="0.3"/>
+    <!-- Saucer -->
+    <ellipse cx="0" cy="0" rx="160" ry="160" fill="none" stroke="#A67C52" stroke-width="2" opacity="0.3"/>
+  </g>
+  <!-- Label -->
+  <text x="400" y="580" text-anchor="middle" font-family="Georgia, serif" font-size="36" fill="#FAF7F2" letter-spacing="6" opacity="0.9">Latte Art</text>
+  <text x="400" y="620" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#A67C52" letter-spacing="3" opacity="0.6">REPLACE WITH PHOTO</text>
+  <!-- Corner accents -->
+  <path d="M40,40 L40,80 M40,40 L80,40" stroke="#A67C52" stroke-width="1.5" opacity="0.3"/>
+  <path d="M760,40 L760,80 M760,40 L720,40" stroke="#A67C52" stroke-width="1.5" opacity="0.3"/>
+  <path d="M40,760 L40,720 M40,760 L80,760" stroke="#A67C52" stroke-width="1.5" opacity="0.3"/>
+  <path d="M760,760 L760,720 M760,760 L720,760" stroke="#A67C52" stroke-width="1.5" opacity="0.3"/>
+</svg>
